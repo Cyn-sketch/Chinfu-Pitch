@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Rove & ChinFu Growth Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+/* VOICE  a confident agency pitch to two sister restaurants: calm, short, every claim tied to a number
+   IDEA   the Escyncial house look (black, burgundy, serif) holding two brand colours: ChinFu's chilli and Rove's sage
+   PICTURE the two falling lines of own-reel views, June to November, drawn wide under the headline; later the Pass as a printed ticket
+   COLOUR black ground, white ink, burgundy #C2223F for what matters, chilli #F0643C for ChinFu, sage #8CCFAE for Rove
+   TYPE   DM Serif Display for titles and big figures, Poppins for text, Montserrat for small labels
+   LAYOUT title and three figures across the top, the chart full width beneath; then the story in five bands, price, contact */
+:root{color-scheme:dark;--bg:#000;--panel:#0d0b0c;--panel2:#141112;--ink:#fff;--dim:rgba(255,255,255,.7);--faint:rgba(255,255,255,.5);--line:rgba(255,255,255,.13);--burg:#8E1430;--hot:#C2223F;--cf:#F0643C;--rv:#8CCFAE;--serif:"DM Serif Display",Georgia,serif;--sub:Montserrat,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);border-top:1px solid var(--line)}
+.band.alt{background:var(--panel)}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2,.serif{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;margin:0;text-wrap:balance}
+h3{font:600 17px/1.35 Poppins,sans-serif;margin:0}
+p{margin:0;max-width:66ch;text-wrap:pretty}
+.dim{color:var(--dim)}.small{font-size:13px;color:var(--faint)}
+.lab{font:600 13px/1.4 var(--sub);color:var(--faint)}
+.head{display:flex;flex-direction:column;gap:10px;max-width:760px}
+.cf{color:var(--cf)}.rv{color:var(--rv)}.hot{color:var(--hot)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+/* top */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.top img{height:16px;width:auto;display:block}
+.top span{font:600 13px var(--sub);color:var(--faint)}
+nav.scroll{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);border-top:1px solid var(--line);background:rgba(0,0,0,.92);z-index:5}
+nav.scroll a{flex:none;text-decoration:none;color:var(--dim);font:600 13px var(--sub);padding:10px 12px;border-radius:999px}
+nav.scroll a:hover{color:#fff;background:var(--panel2)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;justify-content:center}}
+/* hero */
+.hero{border-top:0;padding-top:clamp(20px,3vw,40px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hgrid .lede{font-size:18px;color:var(--dim);margin-top:16px;max-width:56ch}
+.figs{display:grid;grid-template-columns:minmax(0,1fr);border-left:1px solid var(--line)}
+.fg{padding:12px 0 12px 20px;border-bottom:1px solid var(--line)}.fg:last-child{border-bottom:0}
+.fg .v{font-family:var(--serif);font-size:clamp(34px,4vw,46px);line-height:1;white-space:nowrap}
+.fg .l{font-size:14px;color:var(--dim);margin-top:4px}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(3,minmax(0,1fr));border-left:0;border-top:1px solid var(--line)}.fg{border-bottom:0;padding:12px 8px 0 0}.fg .v{font-size:30px}.fg .l{font-size:13px}}
+.chartcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 18px 8px}
+.leg{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--dim);align-items:center}.leg i{display:inline-block;width:22px;height:3px;border-radius:2px;margin-right:8px;vertical-align:4px}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px Poppins,sans-serif;fill:var(--faint);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;white-space:nowrap;opacity:0;transition:opacity .15s}
+/* grids */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.g2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.band.alt .card{background:#000}
+ul.l{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px;color:var(--dim)}ul.l b{color:#fff;font-weight:500}
+/* rented */
+.versus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:700px){.versus{grid-template-columns:minmax(0,1fr)}}
+.big{font-family:var(--serif);font-size:clamp(40px,5vw,60px);line-height:1;white-space:nowrap}
+.rows{display:flex;flex-direction:column;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) max-content;gap:12px;align-items:center;font-size:14px}
+.bar{height:14px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden}.bar span{display:block;height:100%;border-radius:7px}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--dim)}
+.row.me{font-weight:600}.row.me .n{color:#fff}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) max-content}}
+.quote{border-left:3px solid var(--hot);padding:6px 0 6px 18px;font-size:18px;max-width:none}
+/* moves */
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.moves{grid-template-columns:minmax(0,1fr)}}
+.mv{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;grid-template-rows:auto auto 1fr auto;gap:12px}
+.mv .k{font-family:var(--serif);font-size:44px;line-height:1;color:var(--hot)}
+.mv h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15}
+.mv .because{font-size:14px;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
+.mv .because b{color:#fff;font-weight:500}
+.target{display:flex;gap:8px;align-items:baseline;font-size:14px}.target span{font:600 12px var(--sub);color:var(--hot);white-space:nowrap}
+/* pass */
+.pass{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
+@media(max-width:860px){.pass{grid-template-columns:minmax(0,1fr)}}
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:18px;overflow:hidden;min-height:270px;transform:rotate(-1.5deg);box-shadow:0 18px 40px rgba(194,34,63,.18)}
+.ticket>div{padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;position:relative}
+.ticket .a{background:#C8402A;color:#fff}
+.ticket .b{background:#E7F2EA;color:#163D2D;border-left:2px dashed #C8402A}
+.ticket .b::before,.ticket .b::after{content:"";position:absolute;left:-13px;width:24px;height:24px;border-radius:50%;background:var(--panel)}
+.ticket .b::before{top:-12px}.ticket .b::after{bottom:-12px}
+.ticket .t{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);line-height:1.08}
+.ticket .code{font:700 14px var(--sub);border:1.5px dashed currentColor;border-radius:8px;padding:6px 10px;align-self:flex-start;letter-spacing:.04em}
+.ticket small{font-size:13px;opacity:.85}
+@media(prefers-reduced-motion:no-preference){.ticket{transition:transform .4s cubic-bezier(.16,1,.3,1)}.ticket:hover{transform:rotate(0)}}
+@media(max-width:420px){.ticket{grid-template-columns:minmax(0,1fr);transform:none}.ticket .b{border-left:0;border-top:2px dashed #C8402A}.ticket .b::before,.ticket .b::after{display:none}}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:flex;flex-direction:column;gap:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;color:var(--dim)}
+ol.steps li::before{content:counter(s);font-family:var(--serif);font-size:24px;line-height:1.1;color:var(--hot)}
+ol.steps b{color:#fff;font-weight:500}
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.plan>div{padding:24px;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line)}.plan>div:last-child{border-right:0}
+.plan .wk{font:600 13px var(--sub);color:var(--hot)}
+.plan h3{font-family:var(--serif);font-weight:400;font-size:26px}
+.plan .by{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+@media(max-width:860px){.plan{grid-template-columns:minmax(0,1fr)}.plan>div{border-right:0;border-bottom:1px solid var(--line)}.plan>div:last-child{border-bottom:0}}
+/* price */
+.price .amt{font-family:var(--serif);font-size:clamp(40px,4.4vw,54px);line-height:1;white-space:nowrap}
+.price.pick{border-color:var(--hot);background:linear-gradient(180deg,rgba(142,20,48,.28),var(--panel2) 60%)}
+.pill{align-self:flex-start;font:600 12px var(--sub);color:#fff;background:var(--burg);border-radius:999px;padding:4px 10px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 12px var(--sub);color:var(--faint)}td{color:var(--dim)}td:first-child{color:#fff}
+details{border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);color:var(--faint);text-align:left}}
+/* close */
+.close{background:var(--burg);border-top:0}
+.close h2{font-size:clamp(32px,4.4vw,52px)}
+.close .dim{color:rgba(255,255,255,.82)}
+.contact{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#fff;color:#000;text-decoration:none;font:700 14px var(--sub);border-radius:4px;align-self:flex-start}
+.btn:hover{background:#f1e6e8}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="top"><img src="assets/wordmark.png" alt="Escyncial" width="128" height="16"><span>Growth plan for Rove Café and ChinFu · valid till 20 December 2026</span></div>
+<nav class="scroll" aria-label="Sections"><a href="#rented">The problem</a><a href="#works">What works</a><a href="#google">Google</a><a href="#moves">The plan</a><a href="#pass">The Pass</a><a href="#ninety">90 days</a><a href="#invest">Investment</a></nav>
+
+<header class="band hero"><div class="wrap">
+  <div class="hgrid">
+    <div>
+      <h1>Rove and ChinFu are renting their reach. We'll help them own it.</h1>
+      <p class="lede">Since June, both brands' own reels have lost about nine in ten views. The views they still get come from creators and boosts, and very few of those people stay. Here is what the numbers say and what we'd do about it.</p>
+    </div>
+    <div class="figs">
+      <div class="fg"><div class="v hot">−91%</div><div class="l">Typical own reel, June to October, both brands</div></div>
+      <div class="fg"><div class="v">22 lakh</div><div class="l">Views from creators and boosts in six months</div></div>
+      <div class="fg"><div class="v">1,531</div><div class="l">Followers, both brands together</div></div>
+    </div>
+  </div>
+  <div class="chartcard">
+    <div class="leg"><span><i style="background:var(--cf)"></i>ChinFu</span><span><i style="background:var(--rv)"></i>Rove Café</span><span class="small">Median views of each brand's own reels per month (no boosts, no creator collabs)</span></div>
+    <div class="fig" id="trend"><svg role="img" aria-label="Median own-reel views by month, June to November 2026. ChinFu falls from 7,772 to about 1,100; Rove from 8,715 to 1,230."></svg><div class="tip"></div></div>
+  </div>
+</div></header>
+
+<section class="band alt" id="rented"><div class="wrap">
+  <div class="head"><h2>The views are bought. The audience isn't staying.</h2><p class="dim">Boosts and creator posts bring big numbers, but almost none of those viewers follow, book or come back. One boost proves it can work.</p></div>
+  <div class="versus">
+    <div class="card"><span class="lab cf">ChinFu boost · 2 July</span><div class="big">3.4 lakh <span class="dim" style="font-size:.5em">views</span></div><p class="dim">brought <b style="color:#fff">21 follows</b>. That is one follow for every 16,267 views.</p></div>
+    <div class="card"><span class="lab rv">Rove boost · 13 August</span><div class="big">13,833 <span class="dim" style="font-size:.5em">views</span></div><p class="dim">brought <b style="color:#fff">72 follows</b>. One follow for every 192 views, about 85 times better.</p></div>
+  </div>
+  <div class="g3">
+    <div class="card"><h3>Posting slowed</h3><p class="dim">From 15–16 posts a month in July to 5–9 by September and October. The June launches and skits stopped, and everyday menu posts never filled the gap.</p></div>
+    <div class="card"><h3>Strangers are watching</h3><p class="dim">68% of ChinFu's views and 88% of Rove's come from people who don't follow. The reach is there. The reason to stay isn't.</p></div>
+    <div class="card"><h3>Visitors leave</h3><p class="dim">ChinFu: 420 profile visits, only 11 link taps. Rove: 1,325 visits, 98 taps. Nothing on the profile asks them to order, book or come in.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="works"><div class="wrap">
+  <div class="head"><h2>Creators and stories win. Static dish photos don't.</h2><p class="dim">Views per post, 4 June to 4 December 2026.</p></div>
+  <div class="g2">
+    <div class="card"><h3>What a post typically gets</h3><div class="rows" id="fmt"></div><p class="small">Best own reels: Rove's "first love" trend skit (31,337) and ChinFu's "much better now" food reel (25,795).</p></div>
+    <div class="card"><h3>Six creators already posted for both</h3><p class="dim">HEPERFECT, Sana Hooda, Anshita Saxena, Anshika, Teesha and Tanish Sharma worked with both brands. One creator visit can cover two venues.</p><div class="rows" id="crt"></div></div>
+  </div>
+  <p class="quote">Post reels at <b>6:30–7:30 PM</b>. Followers of both accounts peak around 7:30 PM, and reels posted between 5 and 9 PM did best for both brands.</p>
+</div></section>
+
+<section class="band alt" id="google"><div class="wrap">
+  <div class="head"><h2>On Google, the same 4.6 stars with a fraction of the reviews.</h2><p class="dim">Review counts on Google Maps against the places Maps lists next to each brand, 2 December 2026.</p></div>
+  <div class="g2">
+    <div class="card"><h3>Rove Café and nearby cafés</h3><div class="rows" id="gR"></div><ul class="l"><li>Google links to a free template site</li><li>"Pure veg, Jain, next to Mithibai" lives only in creator reels, not on Google</li></ul></div>
+    <div class="card"><h3>ChinFu and nearby Chinese</h3><div class="rows" id="gC"></div><ul class="l"><li>The phone on Google doesn't match Instagram's (which is Rove's number)</li><li>A review places it in Andheri West, and the Facebook Page has 0 followers</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="moves"><div class="wrap">
+  <div class="head"><h2>Four moves, one team for both brands.</h2><p class="dim">Each starts from a number above and ends with a number we'll be judged on.</p></div>
+  <div class="moves">
+    <div class="mv"><div class="k">1</div><h3>Make content worth staying for</h3><p class="dim">3–4 reels a week per brand at 6:30–7:30 PM. One launch or teaser series each month, a weekly trend-skit slot, kitchen and people formats. Static posts drop to one a week. One shoot day covers both venues.</p><p class="because">Because own reels fell from <b>7,772 to 628</b> (ChinFu) and <b>8,715 to 786</b> (Rove) as posting slowed, and skits and teasers were always the winners.</p><div class="target"><span>Target</span>Typical own reel back above 2,500 views by month 2</div></div>
+    <div class="mv"><div class="k">2</div><h3>Run creators and ads as one system</h3><p class="dim">2–3 creator collabs per brand a month, briefed with a hook, a dish and an offer. Stop in-app boosts. Run Partnership Ads on the best collabs within 3–5 km, a follower campaign built on Rove's 13 August boost, and WhatsApp click-to-chat ads for parties.</p><p class="because">Because a typical collab gets <b>about 15,000 views</b> against 1,000 for an own reel, and the right boost can be <b>85 times</b> more efficient.</p><div class="target"><span>Target</span>5x the follows per rupee of today's boosts</div></div>
+    <div class="mv"><div class="k">3</div><h3>Launch the Rove × ChinFu Pass</h3><p class="dim">Every bill at one brand carries an offer for the other. The QR opens WhatsApp, so each pass also grows a customer list both brands share.</p><p class="because">Because it's one owner, two venues a short drive apart, the same creator audience, and today <b>neither brand sends anyone to the other</b>.</p><div class="target"><span>Target</span>5% of passes redeemed by day 60</div></div>
+    <div class="mv"><div class="k">4</div><h3>Turn lookers into guests</h3><p class="dim">Fix phone, address and categories on Google. Add menus and photos, a table QR for reviews with a next-day WhatsApp nudge, and a reply to every review in 48 hours. One link in bio for menu, ordering, booking and the current offer.</p><p class="because">Because Rove has <b>125 reviews against 828</b> at Third Wave, ChinFu has <b>100 against 2,862</b> at Facing East, and few profile visitors ever tap a link.</p><div class="target"><span>Target</span>Rove 300 and ChinFu 250 reviews; link taps above 8%</div></div>
+  </div>
+  <div class="g2">
+    <div class="card"><span class="lab rv">Just for Rove</span><p class="dim"><b style="color:#fff;font-weight:500">Student Hour</b>, a weekday 3–6 PM combo for Mithibai and NMIMS. Birthday and celebration packages through WhatsApp ads. "Pure veg and Jain" as the lead message.</p></div>
+    <div class="card"><span class="lab cf">Just for ChinFu</span><p class="dim">A <b style="color:#fff;font-weight:500">delivery push</b>: combo for two, late-night offers, clean Swiggy and Zomato listings and a direct-order link. A "wok to table" kitchen series.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="pass"><div class="wrap">
+  <div class="head"><h2>The Pass: each brand hands its guests to the other.</h2></div>
+  <div class="pass">
+    <div class="ticket" role="img" aria-label="Sample Rove × ChinFu Pass with one half for each brand">
+      <div class="a"><small>At Rove? Try ChinFu</small><div class="t">15% off your meal at ChinFu, Juhu</div><span class="code">ROVE2CF</span><small>Bill over ₹500 · 14 days · one per bill</small></div>
+      <div class="b"><small>At ChinFu? Try Rove</small><div class="t">A free cold coffee at Rove, Vile Parle</div><span class="code">CF2ROVE</span><small>With any main · 14 days · one per bill</small></div>
+    </div>
+    <ol class="steps">
+      <li><div><b>Hand it over.</b> Staff give a pass with every bill and one line: "You'll love our sister place."</div></li>
+      <li><div><b>Scan to unlock.</b> The QR opens WhatsApp, the guest says hi and gets a code. They're now on the shared list.</div></li>
+      <li><div><b>Redeem and count.</b> Staff key the code at billing as a Petpooja discount tag, so every visit it brings is counted.</div></li>
+      <li><div><b>Read it weekly.</b> Passes given, codes unlocked, redemptions, second visits. Under 3% after four weeks, we change the offer.</div></li>
+    </ol>
+  </div>
+  <p class="small">Offer values are suggestions for the owners to set. Not valid with other offers.</p>
+</div></section>
+
+<section class="band" id="ninety"><div class="wrap">
+  <div class="head"><h2>Ninety days, fix first, then grow.</h2></div>
+  <div class="plan">
+    <div><span class="wk">Month 1</span><h3>Fix and launch</h3><ul class="l"><li>Clean both Google profiles</li><li>Link page, highlights, pinned offer reels</li><li>Ads Manager set up, first Partnership Ads</li><li>Shoot day one, new calendar live</li><li>Pass and WhatsApp opt-in live</li></ul><p class="by"><b>By day 30:</b> clean profiles, reviews coming in 3x faster, Pass at both venues</p></div>
+    <div><span class="wk">Month 2</span><h3>Grow</h3><ul class="l"><li>Series content and weekly skits</li><li>4–6 creator collabs across both</li><li>Follower campaign and retargeting</li><li>Student Hour and delivery push</li><li>First two WhatsApp broadcasts</li></ul><p class="by"><b>By day 60:</b> own reels at 2,500+ views, 5% of passes redeemed</p></div>
+    <div><span class="wk">Month 3</span><h3>Scale what works</h3><ul class="l"><li>More of the best creators and ads, cut the rest</li><li>Celebration packages</li><li>Year-end campaign for both brands</li><li>Quarter review with the owners</li></ul><p class="by"><b>By day 90:</b> 300 and 250 reviews, 2,500+ followers each, 1,000 on WhatsApp</p></div>
+  </div>
+  <p class="dim"><b style="color:#fff;font-weight:500">If it isn't working, we change it.</b> If own reels aren't averaging 2,000 views by the end of month 2, we change the format, not just the timing.</p>
+</div></section>
+
+<section class="band alt" id="invest"><div class="wrap">
+  <div class="head"><h2>One plan, one price, both brands.</h2><p class="dim">Everything on this page, run by one team for Rove and ChinFu together. One shoot day, one creator visit and one WhatsApp list serve both. A 3-month engagement, then month to month with 30 days' notice. All prices exclude GST.</p></div>
+  <div class="g2">
+    <div class="card price pick"><span class="pill">Both brands</span><h3>The Escyncial plan</h3><div class="amt">₹90,000</div><p class="small">per month, excluding GST. Setup included, no extra fee.</p><p class="small" style="color:#fff">Offer valid till 20 December 2026. After that date, the offer will be re-evaluated.</p><ul class="l"><li>Our own shoot day each month, both venues</li><li>12 reels, 4 posts, 12 stories per brand</li><li>Up to 2 creator collabs per brand, briefed and tracked</li><li>Meta ads fully managed, weekly tuning</li><li>Google profiles: review engine, 8 posts per brand, every reply</li><li>WhatsApp list, 2 broadcasts a month, the Pass run for you</li><li>Menu and offer designs, link page, weekly snapshot and monthly report</li></ul></div>
+    <div class="card"><h3>Month 1 setup, included</h3><ul class="l"><li>Fix both Google profiles: phone, address, categories, menus, photos</li><li>Link page, bio, highlight covers, pinned offer reels</li><li>Ads Manager, Facebook Pages and WhatsApp Business set up</li><li>Design of the Pass and the review table QR</li></ul><h3 style="margin-top:8px">Meta ad spend</h3><p class="dim">Paid directly to Meta, not to us. We manage it and grow it only when an ad set proves it brings follows, chats or redemptions.</p></div>
+  </div>
+  <div class="g2">
+    <div class="card"><h3>Paid separately</h3><ul class="l"><li>Creator fees and their meals</li><li>Printing of passes, table tents and menus</li><li>A website, if wanted</li></ul></div>
+    <div class="card"><h3>To start, we need</h3><ul class="l"><li>Admin access to Instagram, Meta, both Google profiles and WhatsApp Business</li><li>Average bill, covers a day, dine-in vs delivery</li><li>Past boost and creator spend</li><li>One person to approve content within 48 hours</li></ul></div>
+  </div>
+  <details><summary>Full scope of work, per month</summary><div class="tw"><table class="stack"><thead><tr><th>Service</th><th>What's included</th></tr></thead><tbody id="scope"></tbody></table></div></details>
+  <details><summary>How these numbers were gathered</summary><p class="dim" style="margin-top:8px">Per-post Instagram Insights for 83 ChinFu and 79 Rove posts (4 June to 4 December 2026), read on 4 December while logged in to each account. "Own reel" means posted by the brand, not boosted and not a creator collab; medians are used so one viral post doesn't skew a month. Account figures cover the last 30 days. Google figures from Google Maps on 2 December; Meta Ad Library showed no ads running. Times and day samples are small, so they are a starting point to test. We don't guarantee numbers: we commit to the work and report against these targets honestly.</p></details>
+</div></section>
+
+<footer class="band close"><div class="wrap">
+  <h2>Two brands, one team, one plan.</h2>
+  <p class="dim">Let's talk through it over a coffee at Rove, or noodles at ChinFu.</p>
+  <a class="btn" href="https://calendly.com/manishkmr2145/30min">Book a 30-minute call</a>
+  <div class="contact"><span>goviral@escyncial.com</span><span>+91 62899 20686</span><span>+91 95825 26868</span></div>
+</div></footer>
+
+<script>{
+const M=['Jun','Jul','Aug','Sep','Oct','Nov'];
+const S={C:{name:'ChinFu',col:'var(--cf)',v:[7772,1771,1231,949,628,1087],n:[7,7,5,6,4,4]},R:{name:'Rove Café',col:'var(--rv)',v:[8715,3313,2646,1057,786,1230],n:[4,10,6,5,6,3]}};
+const fmt=n=>Math.round(n).toLocaleString('en-IN');
+const sh=n=>n>=1e5?(n/1e5).toFixed(1).replace(/\.0$/,'')+'L':n>=1e3?(n/1e3).toFixed(1).replace(/\.0$/,'')+'K':String(Math.round(n));
+const fig=document.getElementById('trend'),svg=fig.querySelector('svg'),tip=fig.querySelector('.tip');
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const narrow=W<520;const m={l:narrow?40:52,r:narrow?58:96,t:22,b:30},mx=10000;
+ const X=i=>m.l+i*(W-m.l-m.r)/(M.length-1),Y=v=>m.t+(1-v/mx)*(H-m.t-m.b);let s='';
+ for(const v of (narrow?[0,5000,10000]:[0,2500,5000,7500,10000]))s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(255,255,255,.09)"/><text x="${m.l-10}" y="${Y(v)+4}" text-anchor="end">${sh(v)}</text>`;
+ M.forEach((l,i)=>s+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${l}</text>`);
+ for(const k of ['C','R']){const d=S[k];const pts=d.v.map((v,i)=>[X(i),Y(v)]);
+  s+=`<path d="M${pts.map(p=>p.join(',')).join(' L')} L${X(5)},${Y(0)} L${X(0)},${Y(0)} Z" fill="${d.col}" opacity=".07"/>`;
+  s+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${d.col}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+  pts.forEach((p,i)=>s+=`<circle data-k="${k}" data-i="${i}" cx="${p[0]}" cy="${p[1]}" r="${narrow?5:6.5}" fill="${d.col}" stroke="#0d0b0c" stroke-width="2.5" style="cursor:pointer"/>`);
+  const ly=k==='C'?Y(d.v[5])+18:Y(d.v[5])-12;
+  s+=`<text x="${X(5)+12}" y="${ly}" style="fill:${d.col};font-weight:600">${fmt(d.v[5])}</text>`;
+  s+=`<text x="${X(0)+12}" y="${Y(d.v[0])+(k==='C'?20:-10)}" style="fill:${d.col};font-weight:600">${fmt(d.v[0])}</text>`}
+ const ax=X(4),ay=Y(800);if(!narrow)s+=`<text x="${ax}" y="${Y(4200)}" text-anchor="middle" style="fill:#fff;font:20px 'DM Serif Display',serif">−91% by October</text><line x1="${ax}" x2="${ax}" y1="${Y(3800)}" y2="${ay-12}" stroke="rgba(255,255,255,.4)"/>`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s};
+const ro=new ResizeObserver(draw);ro.observe(fig);
+svg.addEventListener('pointermove',e=>{const c=e.target.closest('circle');if(!c){tip.style.opacity=0;return}const d=S[c.dataset.k],i=+c.dataset.i,r=fig.getBoundingClientRect();tip.textContent=`${d.name} · ${M[i]} · typical ${fmt(d.v[i])} views · ${d.n[i]} reels`;tip.style.opacity=1;tip.style.left=Math.max(0,Math.min(e.clientX-r.left+12,r.width-260))+'px';tip.style.top=Math.max(e.clientY-r.top-40,0)+'px'});
+svg.addEventListener('pointerleave',()=>tip.style.opacity=0);
+const rows=(id,items,mx)=>{mx=mx||Math.max(...items.map(x=>x[1]));document.getElementById(id).innerHTML=items.map(([l,v,c,me,lab])=>`<div class="row${me?' me':''}"><span>${l}</span><div class="bar"><span style="width:${Math.max(v/mx*100,1.5)}%;background:${c}"></span></div><span class="n">${lab||fmt(v)}</span></div>`).join('')};
+rows('fmt',[['Creator collab',15000,'var(--hot)',1,'≈15,000'],['Own reel, June',8200,'rgba(255,255,255,.55)',0,'≈7,800–8,700'],['Own reel, Oct–Nov',900,'rgba(255,255,255,.55)',0,'≈600–1,200'],['Static dish photo',570,'rgba(255,255,255,.3)',0,'≈530–610']]);
+rows('crt',[['Ayan Khan · ChinFu',125874,'var(--cf)'],['Saima Sayyed · ChinFu',111538,'var(--cf)'],['Teesha · Rove',91758,'var(--rv)'],['Sana Hooda · Rove',89506,'var(--rv)'],['Sana Hooda · ChinFu',86887,'var(--cf)'],['Anshita Saxena · Rove',74344,'var(--rv)']].map(x=>[...x,0,sh(x[1])]));
+const G={R:[['Third Wave Coffee',828],['Cafe Flora',652],['Blue Tokai (VP East)',278],['Rove Café',125,1],['abcoffee VP West',120]],C:[['Facing East',2862],['Chin Chin Chu',2379],['Foo Juhu',147],['Haaochi',140],['ChinFu',100,1]]};
+for(const k of ['R','C'])rows('g'+k,G[k].map(([l,v,me])=>[l,v,me?(k==='R'?'var(--rv)':'var(--cf)'):'rgba(255,255,255,.25)',me]));
+const SC=[['Content and shoots','Our shoot day · 12 reels, 4 posts, 12 stories per brand','You film from our shot list · 8 reels, 4 posts, 8 stories per brand'],['Creator collabs','Up to 2 per brand, briefed and tracked','Up to 1 per brand'],['Meta ads','Both brands, full management, weekly tuning','Both brands, 2 campaigns each'],['Google profiles','Fixes, menus, review engine, 8 posts per brand, every reply','Fixes, 4 posts per brand, every reply'],['WhatsApp and the Pass','Setup, opt-in, 2 broadcasts a month','Setup, opt-in, 1 broadcast a month'],['Menus and print','Unlimited small updates','Up to 6 designs'],['Profile and link page','Built and maintained','Built once, updated monthly'],['Reporting','Monthly report, weekly snapshot, review call','Monthly report']];
+document.getElementById('scope').innerHTML=SC.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+}</script>
+</body>
+</html>
